@@ -8,7 +8,7 @@ This project demonstrates how to deploy shared file storage using **Amazon Elast
 
 The environment consists of two EC2 instances mounting the same EFS filesystem using the NFS protocol.
 
-![Architecture Diagram](images/architecture-diagram.png)
+![Architecture Diagram](diagram/architecture-diagram.png)
 
 ## Technologies
 
